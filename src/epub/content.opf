@@ -32,15 +32,15 @@
 		<dc:title id="title">The Murder of Roger Ackroyd</dc:title>
 		<meta property="file-as" refines="#title">Murder of Roger Ackroyd, The</meta>
 		<dc:subject id="subject-1">Private investigators--England--Fiction</dc:subject>
-		<dc:subject id="subject-2">Detective and mystery stories, English</dc:subject>
-		<dc:subject id="subject-3">Belgians--England--Fiction</dc:subject>
-		<dc:subject id="subject-4">Poirot, Hercule (Fictitious character)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008109474</meta>
+		<dc:subject id="subject-2">Detective and mystery stories, English</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85037269</meta>
+		<dc:subject id="subject-3">Belgians--England--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2009116922</meta>
+		<dc:subject id="subject-4">Poirot, Hercule (Fictitious character)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008109473</meta>
 		<meta property="schema:genre">Mystery</meta>
